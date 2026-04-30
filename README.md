@@ -1,16 +1,39 @@
-## Hi there 👋
+# Hey there, I'm Daniel Lubamba 👋
 
-<!--
-**DLubamba0/DLubamba0** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a computer science student with a strong interest in backend development, AI, cybersecurity, and building real-world applications. I enjoy solving problems and turning ideas into working systems.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Technologies & Tools
+
+- **Languages**: JavaScript, Python, C, HTML, CSS  
+- **Backend**: Node.js, Express, REST APIs  
+- **Database**: SQLite, Sequelize ORM  
+- **Tools**: Git, GitHub, VS Code, Postman  
+- **Other**: JWT Authentication, API Testing  
+
+---
+
+## 🚀 What I'm Currently Working On
+
+- Building backend APIs with authentication and role-based access  
+- Expanding my knowledge in cybersecurity concepts  
+- Improving my data structures and algorithms skills  
+- Developing projects related to basketball and real-world systems  
+
+---
+
+## 🎯 Goals
+
+- Land an internship  
+- Build scalable and secure applications  
+- Continue learning cloud and deployment technologies  
+
+---
+
+## 📫 Let's Connect
+
+- **LinkedIn**: https://www.linkedin.com/in/daniel-lubamba/
+- **Email**: Daniellubamba@abbey.bac.edu
+
+---
