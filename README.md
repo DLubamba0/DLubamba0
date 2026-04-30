@@ -1,6 +1,6 @@
 # Hey there, I'm Daniel Lubamba 👋
 
-I'm a computer science student with a strong interest in backend development, AI, cybersecurity, and building real-world applications. I enjoy solving problems and turning ideas into working systems.
+I'm a computer science student with a strong interest in backend development, AI, cybersecurity, and building real-world applications.  I apply core computer science concepts to design secure, scalable backend systems that solve real-world problems.
 
 ---
 
