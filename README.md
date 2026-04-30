@@ -30,6 +30,31 @@ I'm a computer science student with a strong interest in backend development, AI
 - Continue learning cloud and deployment technologies  
 
 ---
+## 🏀 Featured Projects
+
+### Basketball Tournament Management API
+A full-stack backend REST API designed to manage teams, players, and games for small leagues or tournaments.
+
+- Built with Node.js, Express, and Sequelize ORM  
+- Implemented JWT authentication and role-based authorization  
+- Supports full CRUD operations for teams, players, and games  
+- Deployed to production using Render  
+
+🔗 GitHub: https://github.com/DLubamba0/Final-project  
+🌐 Live API: https://basketball-api-mlhy.onrender.com  
+
+---
+
+### 🍽️ Recipe Sharing Application
+A web application that allows users to create, share, and manage recipes in an organized way.
+
+- Designed and implemented RESTful API endpoints  
+- Integrated database storage for persistent recipe data  
+- Focused on clean data structure and user-friendly design  
+- Demonstrates CRUD operations and data management concepts  
+
+🔗 GitHub: https://github.com/DLubamba0/final-project-recipe-app
+
 
 ## 📫 Let's Connect
 
