@@ -20,7 +20,7 @@ I'm a computer science student with a strong interest in backend development, AI
 - Expanding my knowledge in cybersecurity concepts  
 - Improving my data structures and algorithms skills  
 - Developing projects related to basketball and real-world systems  
-
+- Exploring AI concepts and learning how to integrate AI into real-world applications  
 ---
 
 ## 🎯 Goals
