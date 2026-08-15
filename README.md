@@ -9,7 +9,8 @@ I'm a recent computer science graduate with a strong interest in backend develop
 - **Languages**: JavaScript, Python, C, HTML, CSS  
 - **Backend**: Node.js, Express, REST APIs  
 - **Database**: SQLite, Sequelize ORM  
-- **Tools**: Git, GitHub, VS Code, Postman  
+- **Tools**: Git, GitHub, VS Code, Postman
+- **Cloud & DevOps**: AWS (EC2, S3, IAM, CloudWatch), Google Cloud Platform (Cloud Run, Cloud Build), Docker, CI/CD  
 - **Other**: JWT Authentication, API Testing  
 
 ---
